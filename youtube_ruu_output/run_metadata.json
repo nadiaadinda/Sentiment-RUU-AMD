@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-10-26T06:35:43.529994+00:00",
+  "published_after_utc_inclusive": "2026-08-19T17:00:00Z",
+  "published_before_utc_exclusive": "2026-09-03T17:00:00Z",
+  "publication_period_local_wib": "2026-08-20 through 2026-09-03 inclusive",
+  "keywords": [
+    "RUU Perampasan Aset",
+    "Perampasan Aset Koruptor",
+    "UU Perampasan Aset",
+    "Demo RUU Perampasan Aset",
+    "Tuntutan RUU Perampasan Aset",
+    "DPR RUU Perampasan Aset",
+    "Pengesahan RUU Perampasan Aset"
+  ],
+  "search_orders": [
+    "relevance"
+  ],
+  "search_page_size": 50,
+  "search_total_result_limit_per_keyword": 35,
+  "max_selected_videos": 50,
+  "selection_method": "Jumlah peringkat views dan komentar; nilai lebih kecil mendapat prioritas lebih tinggi.",
+  "min_video_views": 0,
+  "comment_date_filter": null,
+  "reply_date_filter": null,
+  "comment_collection_rule": "Komentar dan balasan dikumpulkan tanpa filter tanggal, sejauh tersedia dan dapat diakses melalui API.",
+  "candidate_video_count": 121,
+  "selected_video_count": 50,
+  "top_level_comment_count": 54575,
+  "reply_count": 7695,
+  "reply_event_edge_count": 7695,
+  "reply_weighted_edge_count": 6313
+}

@@ -1,0 +1,191 @@
+2026-10-26 13:35:43,535 | INFO | === SCRAPING YOUTUBE DIMULAI ===
+2026-10-26 13:35:43,536 | INFO | Periode publikasi video WIB: 20 Agustus–3 September 2026
+2026-10-26 13:35:43,538 | INFO | Batas pencarian: maksimal 35 hasil per kata kunci.
+2026-10-26 13:35:43,539 | INFO | Mencari video | keyword=RUU Perampasan Aset | order=relevance | batas=35 hasil
+2026-10-26 13:35:44,856 | INFO | Halaman 1 | hasil halaman=35 | hasil keyword=35/35 | kandidat unik=35
+2026-10-26 13:35:44,857 | INFO | Selesai keyword 'RUU Perampasan Aset': 35 hasil pencarian diperiksa
+2026-10-26 13:35:44,857 | INFO | Mencari video | keyword=Perampasan Aset Koruptor | order=relevance | batas=35 hasil
+2026-10-26 13:35:45,314 | INFO | Halaman 1 | hasil halaman=35 | hasil keyword=35/35 | kandidat unik=54
+2026-10-26 13:35:45,315 | INFO | Selesai keyword 'Perampasan Aset Koruptor': 35 hasil pencarian diperiksa
+2026-10-26 13:35:45,315 | INFO | Mencari video | keyword=UU Perampasan Aset | order=relevance | batas=35 hasil
+2026-10-26 13:35:45,756 | INFO | Halaman 1 | hasil halaman=35 | hasil keyword=35/35 | kandidat unik=62
+2026-10-26 13:35:45,758 | INFO | Selesai keyword 'UU Perampasan Aset': 35 hasil pencarian diperiksa
+2026-10-26 13:35:45,758 | INFO | Mencari video | keyword=Demo RUU Perampasan Aset | order=relevance | batas=35 hasil
+2026-10-26 13:35:46,279 | INFO | Halaman 1 | hasil halaman=38 | hasil keyword=35/35 | kandidat unik=89
+2026-10-26 13:35:46,281 | INFO | Selesai keyword 'Demo RUU Perampasan Aset': 35 hasil pencarian diperiksa
+2026-10-26 13:35:46,282 | INFO | Mencari video | keyword=Tuntutan RUU Perampasan Aset | order=relevance | batas=35 hasil
+2026-10-26 13:35:46,654 | INFO | Halaman 1 | hasil halaman=35 | hasil keyword=35/35 | kandidat unik=98
+2026-10-26 13:35:46,654 | INFO | Selesai keyword 'Tuntutan RUU Perampasan Aset': 35 hasil pencarian diperiksa
+2026-10-26 13:35:46,655 | INFO | Mencari video | keyword=DPR RUU Perampasan Aset | order=relevance | batas=35 hasil
+2026-10-26 13:35:47,087 | INFO | Halaman 1 | hasil halaman=37 | hasil keyword=35/35 | kandidat unik=113
+2026-10-26 13:35:47,088 | INFO | Selesai keyword 'DPR RUU Perampasan Aset': 35 hasil pencarian diperiksa
+2026-10-26 13:35:47,088 | INFO | Mencari video | keyword=Pengesahan RUU Perampasan Aset | order=relevance | batas=35 hasil
+2026-10-26 13:35:47,538 | INFO | Halaman 1 | hasil halaman=38 | hasil keyword=35/35 | kandidat unik=121
+2026-10-26 13:35:47,541 | INFO | Selesai keyword 'Pengesahan RUU Perampasan Aset': 35 hasil pencarian diperiksa
+2026-10-26 13:35:47,541 | INFO | Kandidat video unik yang ditemukan: 121
+2026-10-26 13:35:47,550 | INFO | File tersimpan: youtube_ruu_output\search_provenance.csv (245 baris)
+2026-10-26 13:35:48,611 | INFO | File tersimpan: youtube_ruu_output\videos_candidates.csv (121 baris)
+2026-10-26 13:35:48,613 | INFO | Total kandidat video setelah deduplikasi: 121
+2026-10-26 13:35:48,614 | INFO | Jumlah video terpilih: 50
+2026-10-26 13:35:48,825 | INFO | File tersimpan: youtube_ruu_output\videos.csv (50 baris)
+2026-10-26 13:35:48,832 | INFO | File tersimpan: youtube_ruu_output\channels.csv (36 baris)
+2026-10-26 13:35:48,839 | INFO | Memproses video 1/50
+2026-10-26 13:35:48,841 | INFO | Mengambil komentar dan balasan: 5rb98fUn-HE | [FULL] UU PERAMPASAN ASET, PERLUKAH?
+2026-10-26 13:39:08,219 | INFO | Selesai video 5rb98fUn-HE | komentar=18733 | balasan=3346
+2026-10-26 13:39:08,221 | INFO | Memproses video 2/50
+2026-10-26 13:39:08,222 | INFO | Mengambil komentar dan balasan: HqZCFMOUrfM | Ahok: Buat Apa UU Perampasan Aset?! 😱 #Ahok #UUPerampasanAset #PolitikIndonesia #dpr
+2026-10-26 13:39:36,297 | INFO | Selesai video HqZCFMOUrfM | komentar=2449 | balasan=572
+2026-10-26 13:39:36,299 | INFO | Memproses video 3/50
+2026-10-26 13:39:36,299 | INFO | Mengambil komentar dan balasan: hJQECKJnhso | anggota DPR ngamuk soal RUU PERAMPASAN ASET KORUPTOR😠 #dpr #dprri #golkar #ruuperampasanaset #rakyat
+2026-10-26 13:40:17,788 | INFO | Selesai video hJQECKJnhso | komentar=7918 | balasan=432
+2026-10-26 13:40:17,789 | INFO | Memproses video 4/50
+2026-10-26 13:40:17,790 | INFO | Mengambil komentar dan balasan: al-xe8Wz_nE | Isi RUU Perampasan Aset bisa bikin semua KENA bukan koruptor doang? #shorts
+2026-10-26 13:40:41,208 | INFO | Selesai video al-xe8Wz_nE | komentar=2343 | balasan=487
+2026-10-26 13:40:41,209 | INFO | Memproses video 5/50
+2026-10-26 13:40:41,210 | INFO | Mengambil komentar dan balasan: EMhsYwuXhO8 | ‼️DEMO SAHKAN RUU PERAMPASAN ASET 27 AGUSTUS 2026 #botokpati #dpr #demo #23agustus #rampasasetkorup
+2026-10-26 13:40:46,388 | INFO | Selesai video EMhsYwuXhO8 | komentar=895 | balasan=26
+2026-10-26 13:40:46,389 | INFO | Memproses video 6/50
+2026-10-26 13:40:46,389 | INFO | Mengambil komentar dan balasan: 8ooSn8wvoUY | RAKYAT AKAN MELAWAN JIKA 15 DESEMBER 2026, RUU PERAMPASAN ASET TIDAK DISAHKAN (SC:ILC) #ampb #dprri
+2026-10-26 13:40:55,459 | INFO | Selesai video 8ooSn8wvoUY | komentar=1284 | balasan=116
+2026-10-26 13:40:55,460 | INFO | Memproses video 7/50
+2026-10-26 13:40:55,461 | INFO | Mengambil komentar dan balasan: alrJTg5IGaE | “PENUNGGANG” DEMO 27 AGUSTUS GAGAL TOTAL?!🔥 RUU PERAMPASAN ASET MALAH BIKIN MAFIA PANIK
+2026-10-26 13:41:21,460 | INFO | Selesai video alrJTg5IGaE | komentar=1628 | balasan=258
+2026-10-26 13:41:21,460 | INFO | Memproses video 8/50
+2026-10-26 13:41:21,461 | INFO | Mengambil komentar dan balasan: Q-yVM5c1LP4 | Hasil demo RUU perampasan aset
+2026-10-26 13:41:30,849 | INFO | Selesai video Q-yVM5c1LP4 | komentar=1161 | balasan=122
+2026-10-26 13:41:30,849 | INFO | Memproses video 9/50
+2026-10-26 13:41:30,850 | INFO | Mengambil komentar dan balasan: OscSkju9k_g | Momen Debat Panas Rocky Gerung vs AMPB soal Hukuman Mati untuk Koruptor di RUU Perampasan Aset
+2026-10-26 13:41:48,399 | INFO | Selesai video OscSkju9k_g | komentar=1211 | balasan=326
+2026-10-26 13:41:48,400 | INFO | Memproses video 10/50
+2026-10-26 13:41:48,400 | INFO | Mengambil komentar dan balasan: TV6QuAsJhMw | Jelang Demo perampasan aset koruptor warga pati, anggota dpr baru koar2
+2026-10-26 13:42:23,149 | INFO | Selesai video TV6QuAsJhMw | komentar=4744 | balasan=217
+2026-10-26 13:42:23,150 | INFO | Memproses video 11/50
+2026-10-26 13:42:23,151 | INFO | Mengambil komentar dan balasan: l257-5Pww6o | Wapres Gibran Sebut Koruptor Harus dimiskinkan, Dorong RUU Perampasan Aset
+2026-10-26 13:42:32,120 | INFO | Selesai video l257-5Pww6o | komentar=1129 | balasan=139
+2026-10-26 13:42:32,121 | INFO | Memproses video 12/50
+2026-10-26 13:42:32,122 | INFO | Mengambil komentar dan balasan: j7zW6lZjqHU | RUU Perampasan Aset Masih Gaib | Feri Amsari
+2026-10-26 13:42:45,129 | INFO | Selesai video j7zW6lZjqHU | komentar=639 | balasan=114
+2026-10-26 13:42:45,129 | INFO | Memproses video 13/50
+2026-10-26 13:42:45,130 | INFO | Mengambil komentar dan balasan: yArINeTj_i8 | DPR Soal RUU Perampasan Aset: Yang Mau Di Rampas Aset Koruptor atau Masyarakat? | NTV
+2026-10-26 13:42:56,590 | INFO | Selesai video yArINeTj_i8 | komentar=764 | balasan=137
+2026-10-26 13:42:56,590 | INFO | Memproses video 14/50
+2026-10-26 13:42:56,591 | INFO | Mengambil komentar dan balasan: fbPDq8no1pA | Perlukah Hukuman Mati & Perampasan Aset diberlakukan Bagi Para Koruptor? | #SPEAKUP
+2026-10-26 13:43:06,469 | INFO | Selesai video fbPDq8no1pA | komentar=645 | balasan=75
+2026-10-26 13:43:06,470 | INFO | Memproses video 15/50
+2026-10-26 13:43:06,470 | INFO | Mengambil komentar dan balasan: tjKq7GfWgJI | Demo UU Perampasan Aset Koruptor🇮🇩 #dpr #demo27agustus2026 #presiden #prabowo #viral
+2026-10-26 13:43:09,660 | INFO | Selesai video tjKq7GfWgJI | komentar=399 | balasan=15
+2026-10-26 13:43:09,661 | INFO | Memproses video 16/50
+2026-10-26 13:43:09,662 | INFO | Mengambil komentar dan balasan: 3p2U4AiNFtQ | Apa Saja Jenis Aset yang Bisa Dirampas dalam RUU Perampasan Aset?
+2026-10-26 13:43:18,068 | INFO | Selesai video 3p2U4AiNFtQ | komentar=546 | balasan=74
+2026-10-26 13:43:18,069 | INFO | Memproses video 17/50
+2026-10-26 13:43:18,069 | INFO | Mengambil komentar dan balasan: 5mBIjkwBj1Y | Botok Pantau Langsung Sidang DPR soal Perampasan Aset: Semoga Aspirasi Rakyat Direalisasi
+2026-10-26 13:43:20,382 | INFO | Selesai video 5mBIjkwBj1Y | komentar=221 | balasan=17
+2026-10-26 13:43:20,382 | INFO | Memproses video 18/50
+2026-10-26 13:43:20,382 | INFO | Mengambil komentar dan balasan: EMoz8rLMetM | Abraham Samad Minta RUU Perampasan Aset Ditunda, Singgung Bobroknya Sistem Peradilan Pidana
+2026-10-26 13:43:25,719 | INFO | Selesai video EMoz8rLMetM | komentar=441 | balasan=64
+2026-10-26 13:43:25,720 | INFO | Memproses video 19/50
+2026-10-26 13:43:25,721 | INFO | Mengambil komentar dan balasan: GtriJ3Y6GIQ | Ruu perampasan aset harus segera di sahkan😡 #ruuperampasanaset #dpr #dprri #puanmaharani #indonesia
+2026-10-26 13:43:28,529 | INFO | Selesai video GtriJ3Y6GIQ | komentar=317 | balasan=15
+2026-10-26 13:43:28,530 | INFO | Memproses video 20/50
+2026-10-26 13:43:28,530 | INFO | Mengambil komentar dan balasan: 33z1rKwIu5o | AHOK SEKARANG BILANG UU PERAMPASAN ASET TIDAK PERLU SEGERA DISAHKAN? I Logika Ade Armando 
+2026-10-26 13:43:39,460 | INFO | Selesai video 33z1rKwIu5o | komentar=420 | balasan=147
+2026-10-26 13:43:39,461 | INFO | Memproses video 21/50
+2026-10-26 13:43:39,463 | INFO | Mengambil komentar dan balasan: FO95_SgHtvk | Menko Imipas Yusril Bongkar Agenda Demo di DPR, Ada RUU Perampasan Aset hingga Pemblokiran Rekening
+2026-10-26 13:43:48,069 | INFO | Selesai video FO95_SgHtvk | komentar=545 | balasan=74
+2026-10-26 13:43:48,070 | INFO | Memproses video 22/50
+2026-10-26 13:43:48,070 | INFO | Mengambil komentar dan balasan: T-FRXQQNNfw | Daftar 3 Wakil DPR RI yang Siap Mundur Jika RUU Perampasan Aset Tak Disahkan hingga 15 Desember 2026
+2026-10-26 13:43:51,250 | INFO | Selesai video T-FRXQQNNfw | komentar=124 | balasan=17
+2026-10-26 13:43:51,250 | INFO | Memproses video 23/50
+2026-10-26 13:43:51,250 | INFO | Mengambil komentar dan balasan: 7qmONDt5DF0 | Kawal RUU Perampasan Aset Koruptor! #opsipolitik #yusufdumdum #ruuperampasanaset #puanmaharani
+2026-10-26 13:43:54,689 | INFO | Selesai video 7qmONDt5DF0 | komentar=221 | balasan=20
+2026-10-26 13:43:54,689 | INFO | Memproses video 24/50
+2026-10-26 13:43:54,690 | INFO | Mengambil komentar dan balasan: ZnWjI2P5wZE | Berjanji! Ketua Komisi III DPR, Habiburokhman Targetkan RUU Perampasan Aset Disahkan Desember 2026
+2026-10-26 13:44:00,389 | INFO | Selesai video ZnWjI2P5wZE | komentar=389 | balasan=31
+2026-10-26 13:44:00,390 | INFO | Memproses video 25/50
+2026-10-26 13:44:00,390 | INFO | Mengambil komentar dan balasan: e71n8L3-jKM | 13 Tindak Pidana Masuk RUU Perampasan Aset, Apakah Warga Bisa Ikut Terancam?
+2026-10-26 13:44:08,200 | INFO | Selesai video e71n8L3-jKM | komentar=422 | balasan=74
+2026-10-26 13:44:08,202 | INFO | Memproses video 26/50
+2026-10-26 13:44:08,203 | INFO | Mengambil komentar dan balasan: CKlC4Fvzz1g | Habiburokhman Jelaskan Isi draft RUU Perampasan Aset - Top News
+2026-10-26 13:44:14,160 | INFO | Selesai video CKlC4Fvzz1g | komentar=275 | balasan=49
+2026-10-26 13:44:14,161 | INFO | Memproses video 27/50
+2026-10-26 13:44:14,161 | INFO | Mengambil komentar dan balasan: JjWTHFvS50w | DPR JANJIKAN RUU Perampasan Aset Disahkan Desember 2026
+2026-10-26 13:44:18,460 | INFO | Selesai video JjWTHFvS50w | komentar=597 | balasan=43
+2026-10-26 13:44:18,461 | INFO | Memproses video 28/50
+2026-10-26 13:44:18,462 | INFO | Mengambil komentar dan balasan: bwGLdyR8sxY | RUU Perampasan Aset Makin Luas, 13 Tindak Pidana Masuk Daftar
+2026-10-26 13:44:24,860 | INFO | Selesai video bwGLdyR8sxY | komentar=119 | balasan=91
+2026-10-26 13:44:24,860 | INFO | Memproses video 29/50
+2026-10-26 13:44:24,860 | INFO | Mengambil komentar dan balasan: 7UQskn0rnzk | Pengumuman Kepastian RUU Perampasan Aset Disahkan
+2026-10-26 13:44:29,721 | INFO | Selesai video 7UQskn0rnzk | komentar=569 | balasan=33
+2026-10-26 13:44:29,722 | INFO | Memproses video 30/50
+2026-10-26 13:44:29,723 | INFO | Mengambil komentar dan balasan: zap6WvKr_jA | NGGAK BUTUH UNDANG-UNDANG PERAMPASAN ASET!!! #dennysumargo #ahok #basukitjahajapurnama #podcast
+2026-10-26 13:44:32,030 | INFO | Selesai video zap6WvKr_jA | komentar=117 | balasan=11
+2026-10-26 13:44:32,031 | INFO | Memproses video 31/50
+2026-10-26 13:44:32,031 | INFO | Mengambil komentar dan balasan: 1QbuiNTPbhY | Draf RUU Perampasan Aset Yang Beredar Ternyata "Tindak Pidana" Bukan Koruptor
+2026-10-26 13:44:35,080 | INFO | Selesai video 1QbuiNTPbhY | komentar=185 | balasan=33
+2026-10-26 13:44:35,080 | INFO | Memproses video 32/50
+2026-10-26 13:44:35,081 | INFO | Mengambil komentar dan balasan: sqHD8CIH0AA | RUU PERAMPASAN ASET TUNTAS PALING LAMBAT 15 DESEMBER 2026!
+2026-10-26 13:44:39,100 | INFO | Selesai video sqHD8CIH0AA | komentar=215 | balasan=25
+2026-10-26 13:44:39,101 | INFO | Memproses video 33/50
+2026-10-26 13:44:39,102 | INFO | Mengambil komentar dan balasan: GmjPbRW5rIw | Geng Rakyat bantah Jokowi dalang demo RUU Perampasan Aset, Pemuda NTT cecar Anies & Ketua DPR mundur
+2026-10-26 13:44:41,940 | INFO | Selesai video GmjPbRW5rIw | komentar=120 | balasan=33
+2026-10-26 13:44:41,940 | INFO | Memproses video 34/50
+2026-10-26 13:44:41,941 | INFO | Mengambil komentar dan balasan: U3Fsbn1nvZM | Situasi Terkini Demo RUU Perampasan Aset! Massa Mulai Panjati Pagar Gedung DPR | iNews Terkini
+2026-10-26 13:44:45,200 | INFO | Selesai video U3Fsbn1nvZM | komentar=113 | balasan=23
+2026-10-26 13:44:45,201 | INFO | Memproses video 35/50
+2026-10-26 13:44:45,202 | INFO | Mengambil komentar dan balasan: AmceFPGZxK8 | Disaksikan Botok Pati, Detik-detik DPR Sepakat RUU Perampasan Aset Disahkan 15 Desember 2026
+2026-10-26 13:44:50,330 | INFO | Selesai video AmceFPGZxK8 | komentar=176 | balasan=28
+2026-10-26 13:44:50,331 | INFO | Memproses video 36/50
+2026-10-26 13:44:50,331 | INFO | Mengambil komentar dan balasan: FfyY2lygwBE | Temui Pimpinan DPR, Masyarakat Pati Desak Segera Sahkan RUU Perampasan Aset
+2026-10-26 13:44:54,181 | INFO | Selesai video FfyY2lygwBE | komentar=280 | balasan=35
+2026-10-26 13:44:54,183 | INFO | Memproses video 37/50
+2026-10-26 13:44:54,184 | INFO | Mengambil komentar dan balasan: 1L3Em3SKJZI | AHOK BUKA SUARA SOAL UU PERAMPASAN ASET, KORUPTOR ATAU RAKYAT #shorts #news #ahok
+2026-10-26 13:44:56,830 | INFO | Selesai video 1L3Em3SKJZI | komentar=105 | balasan=9
+2026-10-26 13:44:56,831 | INFO | Memproses video 38/50
+2026-10-26 13:44:56,832 | INFO | Mengambil komentar dan balasan: R3M5aZx5RGg | Yusril Sebut Prabowo Beri Instruksi Selesaikan RUU Perampasan Aset, Targetkan Akhir Desember 2026
+2026-10-26 13:44:58,451 | INFO | Selesai video R3M5aZx5RGg | komentar=69 | balasan=8
+2026-10-26 13:44:58,452 | INFO | Memproses video 39/50
+2026-10-26 13:44:58,453 | INFO | Mengambil komentar dan balasan: QdOg1UstfVQ | Yusril Respons Demo Aktivis Pati di DPR soal RUU Perampasan Aset
+2026-10-26 13:45:02,160 | INFO | Selesai video QdOg1UstfVQ | komentar=330 | balasan=37
+2026-10-26 13:45:02,161 | INFO | Memproses video 40/50
+2026-10-26 13:45:02,162 | INFO | Mengambil komentar dan balasan: FWGiOtfjU90 | Didesak Mundur AMPB, Puan Jamin RUU Perampasan Aset Disahkan Desember
+2026-10-26 13:45:05,440 | INFO | Selesai video FWGiOtfjU90 | komentar=249 | balasan=23
+2026-10-26 13:45:05,441 | INFO | Memproses video 41/50
+2026-10-26 13:45:05,442 | INFO | Mengambil komentar dan balasan: gBwxeb0x4IY | 13 Pidana Masuk RUU Perampasan Aset: Korupsi, Pajak, hingga Perdagangan Orang
+2026-10-26 13:45:11,182 | INFO | Selesai video gBwxeb0x4IY | komentar=103 | balasan=46
+2026-10-26 13:45:11,182 | INFO | Memproses video 42/50
+2026-10-26 13:45:11,183 | INFO | Mengambil komentar dan balasan: LuLWkvfZIXM | Polemik UU perampasan aset #dialectique #dialektika #prabowo #gibran #jokowi #uuperampasanaset
+2026-10-26 13:45:16,521 | INFO | Selesai video LuLWkvfZIXM | komentar=159 | balasan=34
+2026-10-26 13:45:16,521 | INFO | Memproses video 43/50
+2026-10-26 13:45:16,522 | INFO | Mengambil komentar dan balasan: 1FLTb3qr3Rk | RUU Perampasan Aset Masukkan 13 Tindak Pidana, Apa Saja?
+2026-10-26 13:45:24,460 | INFO | Selesai video 1FLTb3qr3Rk | komentar=119 | balasan=137
+2026-10-26 13:45:24,460 | INFO | Memproses video 44/50
+2026-10-26 13:45:24,460 | INFO | Mengambil komentar dan balasan: mGwlFmppmLY | RUU Perampasan Aset, Bukan Menyasar Koruptor?! #gerpoltv #politik #ruuperampasanaset #ampb #pati
+2026-10-26 13:45:28,570 | INFO | Selesai video mGwlFmppmLY | komentar=134 | balasan=26
+2026-10-26 13:45:28,571 | INFO | Memproses video 45/50
+2026-10-26 13:45:28,572 | INFO | Mengambil komentar dan balasan: 6hGHe36sBHk | MAHFUD MD BUKA SUARA‼️ RUU PERAMPASAN ASET SEGERA DISAHKAN❓️
+2026-10-26 13:45:29,570 | INFO | Selesai video 6hGHe36sBHk | komentar=101 | balasan=2
+2026-10-26 13:45:29,571 | INFO | Memproses video 46/50
+2026-10-26 13:45:29,572 | INFO | Mengambil komentar dan balasan: THcHEvaJ8cY | Dikebut! DPR Pastikan RUU Perampasan Aset Disahkan Paling Lambat Desember 2026 | SAPA MALAM
+2026-10-26 13:45:30,811 | INFO | Selesai video THcHEvaJ8cY | komentar=166 | balasan=6
+2026-10-26 13:45:30,812 | INFO | Memproses video 47/50
+2026-10-26 13:45:30,812 | INFO | Mengambil komentar dan balasan: gx10LADx-fE | Ferdinand Curiga Demo RUU Perampasan Aset Ditunggangi Kepentingan Politik: Ada Upaya Penggulingan
+2026-10-26 13:45:34,311 | INFO | Selesai video gx10LADx-fE | komentar=457 | balasan=33
+2026-10-26 13:45:34,312 | INFO | Memproses video 48/50
+2026-10-26 13:45:34,313 | INFO | Mengambil komentar dan balasan: RE0jSgmnvXg | Demo AMPB Digelar Besok, DPR Pastikan RUU Perampasan Aset Disahkan
+2026-10-26 13:45:34,850 | INFO | Selesai video RE0jSgmnvXg | komentar=81 | balasan=3
+2026-10-26 13:45:34,852 | INFO | Memproses video 49/50
+2026-10-26 13:45:34,852 | INFO | Mengambil komentar dan balasan: QNY28DK2Uas | Demo 27 Agustus Tuntut RUU Perampasan Aset, Qodari Ungkap Prabowo Sejalan dengan Aspirasi Rakyat!
+2026-10-26 13:45:36,841 | INFO | Selesai video QNY28DK2Uas | komentar=27 | balasan=9
+2026-10-26 13:45:36,842 | INFO | Memproses video 50/50
+2026-10-26 13:45:36,842 | INFO | Mengambil komentar dan balasan: PGuqyi_TjQ4 | Yusril: Pemerintah Siap Selesaikan RUU Perampasan Aset
+2026-10-26 13:45:38,001 | INFO | Selesai video PGuqyi_TjQ4 | komentar=121 | balasan=3
+2026-10-26 13:45:38,868 | INFO | File tersimpan: youtube_ruu_output\comments.csv (54575 baris)
+2026-10-26 13:45:39,075 | INFO | File tersimpan: youtube_ruu_output\replies.csv (7695 baris)
+2026-10-26 13:45:39,164 | INFO | File tersimpan: youtube_ruu_output\reply_edges_event.csv (7695 baris)
+2026-10-26 13:45:39,193 | INFO | File tersimpan: youtube_ruu_output\reply_edges_weighted.csv (6313 baris)
+2026-10-26 13:45:39,227 | INFO | File tersimpan: youtube_ruu_output\daily_comment_activity.csv (67 baris)
+2026-10-26 13:45:39,231 | INFO | === SCRAPING SELESAI ===
+2026-10-26 13:45:39,232 | INFO | Video terpilih: 50
+2026-10-26 13:45:39,232 | INFO | Komentar tingkat atas: 54575
+2026-10-26 13:45:39,232 | INFO | Balasan: 7695
+2026-10-26 13:45:39,234 | INFO | Output: C:\Sains Data\Semester 7\AMD\tugas_smm_api_v2\youtube_ruu_output
